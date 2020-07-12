@@ -8,7 +8,6 @@ JavaDoc:https://xuanxuqaq.github.io/ExamplePlugin/FileEngine/Example/Plugin/Plug
 
 ```java
 public class PluginMain extends Plugin {
-
     @Override
     public void textChanged(String text) {
         System.out.println(text);
@@ -23,6 +22,14 @@ public class PluginMain extends Plugin {
     public void unloadPlugin() {
         System.out.println("plugin unloaded");
     }
+}
+```
 
+You also need to define the entry class of the plugin in the "src/main/resources/pluginInfo.json".
+```json
+{
+  "className" : "FileEngine.Example.Plugin.PluginMain",
+  "identifier" : "example",
+  "name" : "Example Plugin"
 }
 ```
