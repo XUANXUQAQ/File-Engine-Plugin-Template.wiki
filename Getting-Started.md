@@ -5,7 +5,7 @@ The following code shows how to print the text when the search bar text changed.
 You can check the JavaDoc to see more information about the interface and the function in detail.
 JavaDoc:
 
-`{
+```java
 public class PluginMain extends Plugin {
 
     @Override
@@ -24,4 +24,4 @@ public class PluginMain extends Plugin {
     }
 
 }
-}`
+```
