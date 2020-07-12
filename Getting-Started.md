@@ -8,6 +8,7 @@ JavaDoc:
 `
 
 public class PluginMain extends Plugin {
+
     @Override
     public void textChanged(String text) {
         System.out.println(text);
@@ -22,6 +23,7 @@ public class PluginMain extends Plugin {
     public void unloadPlugin() {
         System.out.println("plugin unloaded");
     }
+
 }
 
 `
