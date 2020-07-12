@@ -6,6 +6,7 @@ You can check the JavaDoc to see more information about the interface and the fu
 JavaDoc:
 
 `
+
 public class PluginMain extends Plugin {
     @Override
     public void textChanged(String text) {
@@ -22,4 +23,5 @@ public class PluginMain extends Plugin {
         System.out.println("plugin unloaded");
     }
 }
+
 `
