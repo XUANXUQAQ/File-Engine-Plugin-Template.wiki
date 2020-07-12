@@ -4,7 +4,7 @@ What you need to do is just modify the content in "pluginMain" to achieve the fu
 The following code shows how to print the text when the search bar text changed.
 You can check the JavaDoc to see more information about the interface and the function in detail.
 
-JavaDoc:
+JavaDoc:https://xuanxuqaq.github.io/ExamplePlugin/FileEngine/Example/Plugin/PluginMain.html
 
 ```java
 public class PluginMain extends Plugin {
