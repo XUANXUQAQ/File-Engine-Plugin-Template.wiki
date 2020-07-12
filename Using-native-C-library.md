@@ -10,8 +10,8 @@
    Check if the disk is a local disk or removable disk.
    boolean isLocalDisk(String path);
 
-3.isNTFS.dll
+3. isNTFS.dll
    Check if the disk is formatted as NTFS.
    boolean isDiskNTFS(String disk);
 
-You can also make your own library, and use them in the plugin.
+**You can also make your own library, and use them in the plugin.**
