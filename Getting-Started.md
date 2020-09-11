@@ -28,11 +28,11 @@ public class PluginMain extends Plugin {
 You also need to define the entry class of the plugin in the "src/main/resources/PluginInfo.json".
 
 Note: The plugin file name must be the same as the plugin name defined in the PluginInfo.json file.
-For example, if the plugin name is defined in PluginInfo.json as "Example", the plugin file name must be "Example.jar".
+For example, if the plugin name is defined in PluginInfo.json as "ExamplePlugin", the plugin file name must be "ExamplePlugin.jar".
 ```json
 {
   "className" : "FileEngine.Example.Plugin.PluginMain",
   "identifier" : "example",
-  "name" : "Example Plugin"
+  "name" : "ExamplePlugin"
 }
 ```
