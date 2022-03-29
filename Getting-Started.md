@@ -1,5 +1,5 @@
 First, download the plugin template to your working dir.
-What you need to do is just modify the content in "pluginMain" to achieve the function you want.
+What you need to do is just modify the content in "PluginMain" amd implement the function you want.
 
 The following code shows how to print the text when the search bar text changed.
 You can check the JavaDoc to see more information about the interface and the function in detail.
