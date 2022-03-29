@@ -1,5 +1,4 @@
-# File-Engine uses jna to load native library.
-**[Java-Native-Access](https://github.com/java-native-access/jna).**
+# File-Engine uses jni to load native library.
 
 ## The following are the libraries owned by File-Engine:
 1. getAscII.dll
