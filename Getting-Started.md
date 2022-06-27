@@ -1,10 +1,10 @@
-First, download the plugin template to your working dir.
-What you need to do is just modify the content in "PluginMain" amd implement the function you want.
+# Getting Started
 
-The following code shows how to print the text when the search bar text changed.
-You can check the JavaDoc to see more information about the interface and the function in detail.
+首先，下载插件模板到你的工作文件夹，你只需要实现PluginMain类中对应的接口即可。
 
-JavaDoc:https://xuanxuqaq.github.io/index.html
+
+
+下面的代码展示了如何在搜索框的字符串改变时将字符串打印出来。你可以查看Javadoc找到关于更多方法和接口的细节。
 
 ```java
 public class PluginMain extends Plugin {
@@ -14,7 +14,7 @@ public class PluginMain extends Plugin {
     }
 
     @Override
-    public void loadPlugin() {
+    public void loadPlugin(Map<String, Object> configs) {
         System.out.println("plugin loaded");
     }
 
@@ -25,10 +25,12 @@ public class PluginMain extends Plugin {
 }
 ```
 
-You also need to define the entry class of the plugin in the "src/main/resources/PluginInfo.json".
+你需要在src/main/resources/PluginInfo.json中定义插件的接口类，插件的名称，插件的标识符。
 
-Note: The plugin file name must be the same as the plugin name defined in the PluginInfo.json file.
-For example, if the plugin name is defined in PluginInfo.json as "ExamplePlugin", the plugin file name must be "ExamplePlugin.jar".
+## 插件的文件名称必须与PluginInfo.json中的name相同
+
+## 插件的标识符用于在搜索框中输入不同的标识符来切换不同的插件。
+
 ```json
 {
   "className" : "FileEngine.Example.Plugin.PluginMain",
@@ -36,3 +38,5 @@ For example, if the plugin name is defined in PluginInfo.json as "ExamplePlugin"
   "name" : "ExamplePlugin"
 }
 ```
+
+
